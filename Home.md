@@ -1,6 +1,13 @@
-# How To Build a Debian Package from this
+## How To Build a Debian Package from this repo
 
-**General instructions:**
+**Prerequisites**
+
+You might need to install these packages:
+```
+sudo apt-get install quilt git-buildpackage
+```
+
+**General instructions**
 
  * clone the repo
  * add the LuaJIT upstream repo as remote
